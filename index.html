@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicken Counter | 프리미엄 치킨 카운터</title>
+    <meta name="description" content="세상에서 가장 우아한 치킨 카운터입니다. 당신의 치킨 소비를 실시간으로 기록하세요.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-container">
+        <header>
+            <h1 id="main-title">Chicken Counter</h1>
+            <p class="subtitle">우아하게 기록하는 당신의 치킨 라이프</p>
+        </header>
+
+        <main>
+            <div class="counter-display">
+                <div class="count-label">오늘의 치킨</div>
+                <div id="count-value" class="count-number">0</div>
+                <div class="count-suffix">마리</div>
+            </div>
+
+            <div class="controls">
+                <button id="add-btn" class="btn primary" aria-label="치킨 추가">
+                    <span class="icon">+</span>
+                    <span class="text">한 마리 더!</span>
+                </button>
+                <button id="reset-btn" class="btn secondary" aria-label="초기화">
+                    <span class="text">초기화</span>
+                </button>
+            </div>
+        </main>
+
+        <footer>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">누적 치킨</span>
+                    <span id="total-count" class="stat-value">0</span>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 Chicken Counter. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
